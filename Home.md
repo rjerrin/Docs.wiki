@@ -1,0 +1,1 @@
+Notes on FreeBSD,Gnu/Linux,Scripting,Cloud Computing and anything under the Sky.
