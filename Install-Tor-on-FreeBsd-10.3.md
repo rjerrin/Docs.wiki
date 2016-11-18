@@ -28,6 +28,8 @@ Start Tor service
 
 Configure browser to use the tor service.
 
-I'm using firefox network settings as below
+Preferences->Advanced->Network->Settings 
+Select Manual Proxy Configuration -> Select SOCKS5 and Remote DNS 
+Socks Host -> localhost port->9050
 
-tor-firefox-setting
+
