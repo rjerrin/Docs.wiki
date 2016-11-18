@@ -1,0 +1,17 @@
+Bourne shell [: missing ] operator
+
+I was getting the [: missing ]  error on shell script on the following if condition.
+
+#!/bin/sh
+if [  $# -ne 1 && $# -ne 2 ]
+
+Error was that it should be written as :
+
+if [  $# -ne 1  -a  $# -ne 2 ]
+
+or
+
+if  [  $# -ne 1 ] &&  [ $# -ne 2 ]
+
+
+
